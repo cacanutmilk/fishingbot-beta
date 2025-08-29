@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Worm Bait",
+    "rarity": "Common",
+    "description": "A basic bait. Effective for common fish.",
+    "uses": -1,
+    "bonus": {
+      "Common": 5
+    }
+  },
+  {
+    "name": "Minnow Bait",
+    "rarity": "Uncommon",
+    "description": "Small fish that attract mid-tier predators.",
+    "uses": 10,
+    "bonus": {
+      "Uncommon": 5,
+      "Rare": 2
+    }
+  },
+  {
+    "name": "Insect Bait",
+    "rarity": "Uncommon",
+    "description": "Crunchy bugs. Loved by river fish.",
+    "uses": 15,
+    "bonus": {
+      "Common": 3,
+      "Uncommon": 4
+    }
+  },
+  {
+    "name": "Golden Shrimp",
+    "rarity": "Rare",
+    "description": "Rare shrimp said to attract legendary beasts.",
+    "uses": 3,
+    "bonus": {
+      "Legendary": 4
+    }
+  },
+  {
+    "name": "Mutant Leech",
+    "rarity": "Epic",
+    "description": "Glows in the dark. Fish can’t resist.",
+    "uses": 5,
+    "bonus": {
+      "Rare": 3,
+      "Epic": 5
+    }
+  },
+  {
+    "name": "Ancient Kelp",
+    "rarity": "Mythic",
+    "description": "Only grows once every 100 years. Smells divine.",
+    "uses": 1,
+    "bonus": {
+      "Mythic": 7,
+      "Legendary": 4
+    }
+  }
+]
